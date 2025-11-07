@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le Gourmet Urbain</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero" id="accueil">
+    <nav class="navbar">
+      <a class="logo" href="#accueil">Le Gourmet Urbain</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Ouvrir le menu" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+      </label>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#reservation">Réservations</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <span class="eyebrow">Cuisine de saison</span>
+      <h1>Une expérience culinaire au cœur de la ville</h1>
+      <p>Produits frais, ambiance chaleureuse et plats inspirés du terroir avec une touche contemporaine.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#reservation">Réserver une table</a>
+        <a class="btn ghost" href="#menu">Explorer le menu</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section highlights" aria-labelledby="highlights-title">
+      <div class="container">
+        <h2 id="highlights-title">Nos engagements</h2>
+        <div class="highlight-grid">
+          <article class="highlight-card">
+            <div class="icon">🍽️</div>
+            <h3>Produits locaux</h3>
+            <p>Nous travaillons avec des producteurs de la région pour garantir fraîcheur et qualité.</p>
+          </article>
+          <article class="highlight-card">
+            <div class="icon">🥂</div>
+            <h3>Accords mets & vins</h3>
+            <p>Notre sommelier sélectionne des crus d'exception pour sublimer chaque plat.</p>
+          </article>
+          <article class="highlight-card">
+            <div class="icon">🌿</div>
+            <h3>Carte responsable</h3>
+            <p>Des recettes créatives qui respectent la saisonnalité et réduisent le gaspillage.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <span class="eyebrow">Menu dégustation</span>
+        <h2 id="menu-title">Une carte qui évolue au rythme des saisons</h2>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <h3>Entrées</h3>
+            <ul>
+              <li>
+                <span>Tartare de dorade aux agrumes</span>
+                <span class="price">16 €</span>
+              </li>
+              <li>
+                <span>Velouté de potimarron, noisettes torréfiées</span>
+                <span class="price">12 €</span>
+              </li>
+              <li>
+                <span>Œuf parfait, champignons sauvages</span>
+                <span class="price">14 €</span>
+              </li>
+            </ul>
+          </article>
+          <article class="menu-card">
+            <h3>Plats</h3>
+            <ul>
+              <li>
+                <span>Filet de bar, émulsion citronnée</span>
+                <span class="price">28 €</span>
+              </li>
+              <li>
+                <span>Magret de canard, carottes glacées</span>
+                <span class="price">29 €</span>
+              </li>
+              <li>
+                <span>Risotto crémeux aux asperges vertes</span>
+                <span class="price">24 €</span>
+              </li>
+            </ul>
+          </article>
+          <article class="menu-card">
+            <h3>Desserts</h3>
+            <ul>
+              <li>
+                <span>Palet chocolat noir, praliné croustillant</span>
+                <span class="price">11 €</span>
+              </li>
+              <li>
+                <span>Île flottante à la fève tonka</span>
+                <span class="price">10 €</span>
+              </li>
+              <li>
+                <span>Tartelette citron yuzu meringuée</span>
+                <span class="price">12 €</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="apropos" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-text">
+          <span class="eyebrow">À propos</span>
+          <h2 id="about-title">L'histoire du Gourmet Urbain</h2>
+          <p>Issu d'une passion commune pour la gastronomie, Le Gourmet Urbain est né de l'envie de partager une cuisine raffinée mais accessible. Notre équipe imagine des plats qui racontent le terroir français, tout en s'ouvrant aux influences du monde.</p>
+          <p>Chaque détail est soigné : de la sélection des producteurs à l'atmosphère intimiste de notre salle. Nous croyons que la cuisine est un voyage sensoriel.</p>
+          <div class="signature">
+            <span>Chef Élise Martin</span>
+            <span class="role">Cheffe exécutive</span>
+          </div>
+        </div>
+        <div class="about-image" role="presentation" aria-hidden="true">
+          <div class="photo"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <span class="eyebrow">Ambiance</span>
+        <h2 id="gallery-title">Un écrin chaleureux</h2>
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=1200&q=80"
+              alt="Salle du restaurant Le Gourmet Urbain avec une grande baie vitrée"
+              loading="lazy"
+            />
+            <figcaption>Salle lumineuse avec vue sur la ville</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1473093226795-af9932fe5856?auto=format&fit=crop&w=1200&q=80"
+              alt="Plat signature du Gourmet Urbain dressé sur assiette en céramique"
+              loading="lazy"
+            />
+            <figcaption>Plat signature aux saveurs iodées</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img
+              src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1200&q=80"
+              alt="Brigade en cuisine en pleine préparation"
+              loading="lazy"
+            />
+            <figcaption>Une brigade engagée et créative</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reservation" id="reservation" aria-labelledby="reservation-title">
+      <div class="container">
+        <span class="eyebrow">Réservations</span>
+        <h2 id="reservation-title">Réservez votre expérience</h2>
+        <form class="reservation-form" action="#" method="post">
+          <div class="form-group">
+            <label for="name">Nom complet</label>
+            <input type="text" id="name" name="name" placeholder="Marie Dupont" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" placeholder="marie.dupont@email.com" required />
+          </div>
+          <div class="form-group inline">
+            <div>
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div>
+              <label for="time">Horaire</label>
+              <input type="time" id="time" name="time" required />
+            </div>
+            <div>
+              <label for="guests">Convives</label>
+              <input type="number" id="guests" name="guests" min="1" max="8" value="2" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Allergies, préférences..."></textarea>
+          </div>
+          <button class="btn primary" type="submit">Envoyer la demande</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <span class="eyebrow">Nous trouver</span>
+          <h2 id="contact-title">Contact & accès</h2>
+          <p>12 rue des Artisans, 75003 Paris</p>
+          <p>Ouvert du mardi au samedi, 12h - 14h30 et 19h - 23h</p>
+          <p>01 23 45 67 89 • reservation@gourmet-urbain.fr</p>
+        </div>
+        <div class="map-placeholder" role="presentation" aria-hidden="true">
+          <span>Plan interactif à intégrer</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo" href="#accueil">Le Gourmet Urbain</a>
+        <p>Une cuisine sincère, respectueuse des saisons et des artisans.</p>
+      </div>
+      <div>
+        <h3>Horaires</h3>
+        <ul>
+          <li>Mardi - Samedi</li>
+          <li>Déjeuner : 12h - 14h30</li>
+          <li>Dîner : 19h - 23h</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Suivez-nous</h3>
+        <ul class="social-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Facebook</a></li>
+          <li><a href="#">Tripadvisor</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">© <span id="year"></span> Le Gourmet Urbain. Tous droits réservés.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
